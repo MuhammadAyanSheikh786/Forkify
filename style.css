@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f9f5f3;
+    color: #333;
+}
+
+/* ================= HEADER ================= */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    color: #f38e82;
+    font-size: 28px;
+}
+
+/* SEARCH */
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+#search {
+    width: 350px;
+    padding: 12px 18px;
+    border-radius: 30px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    outline: none;
+}
+
+#sb {
+    padding: 12px 22px;
+    border-radius: 30px;
+    border: none;
+    background: #f38e82;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#sb:hover {
+    background: #ee7c70;
+}
+
+/* ADD BUTTON */
+#addrecipe {
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: none;
+    background: #f38e82;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#addrecipe:hover {
+    background: #ee7c70;
+}
+
+/* ================= MAIN ================= */
+#md {
+    display: flex;
+    padding: 30px;
+    gap: 30px;
+}
+
+/* SIDEBAR */
+#sidediv {
+    width: 25%;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+#sidediv h2 {
+    margin-bottom: 15px;
+    color: #f38e82;
+}
+
+.recipe-item {
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.recipe-item:hover {
+    background: #f9f5f3;
+}
+
+/* CONTENT */
+.content {
+    flex: 1;
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.content h2 {
+    margin-bottom: 10px;
+    color: #f38e82;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    #md {
+        flex-direction: column;
+    }
+
+    #sidediv {
+        width: 100%;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    #search {
+        width: 100%;
+    }
+}
+
+
+
+/* page scroll band */
+body {
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* sidebar scrollable */
+#sidediv {
+    height: calc(100vh - 120px); /* header ki height minus */
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+/* smooth scrollbar (optional) */
+#sidediv::-webkit-scrollbar {
+    width: 6px;
+}
+
+#sidediv::-webkit-scrollbar-thumb {
+    background: #f38e82;
+    border-radius: 10px;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Forkify UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <h1 class="logo">🍴 Forkify</h1>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search your recipe..." id="search">
+        <button id="sb" onclick="search()">Search</button>
+    </div>
+
+    <button id="addrecipe">
+        ➕ Add Recipe
+    </button>
+</header>
+
+<main id="md">
+
+    <aside id="sidediv">
+        <h2>Recipes</h2>
+        <div class="recipe-item">Pizza</div>
+        <div class="recipe-item">Burger</div>
+        <div class="recipe-item">Pasta</div>
+    </aside>
+
+    <section class="content">
+        <h2>Start by searching a recipe 🍳</h2>
+        <p>Your recipe details will appear here.</p>
+    </section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
